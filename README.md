@@ -52,32 +52,31 @@ Output: 4
 
 1. Clone this repository:
 ```bash
-git clone YOUR_REPOSITORY_URL
+Download this file Exercise
 ```
 
 2. Open the project folder.
 
 3. Compile the program:
 ```bash
-gcc main.c -o main
+gcc Exercise.c -o main
 ```
 
 4. Run the program:
 
 **Windows:**
 ```bash
-main.exe
+Exercise.exe
 ```
 
 **Linux:**
 ```bash
-./main
+./Exercise
 ```
 
 ## 👨‍🎓 Author
 **Achraf Djelid**
 
-First-Year Computer Science Student
 
 ## 📌 Learning Purpose
 This project is part of my journey to learn C programming and strengthen my understanding of algorithms and data structures.
